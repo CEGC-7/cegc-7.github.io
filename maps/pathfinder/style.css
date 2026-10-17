@@ -5,6 +5,7 @@
   border: 2px solid #333;
   border-radius: 8px;
   transition: transform 0.3s ease;
+  vertical-align: middle;
 }
 
 .gallery img:hover {
