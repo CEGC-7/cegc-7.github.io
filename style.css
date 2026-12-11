@@ -89,8 +89,8 @@ p {
 }
 
 .icon {
-  width: 16px;
   height: 16px;
+  width: auto;
   vertical-align: middle;
   margin-right: 6px;
 }
